@@ -8,7 +8,7 @@
   ];
 
   programs.fuzzel.enable = true;
-  wayland.windowManager.river = {
+  wayland.windowManager.river-classic = {
     enable = true;
     xwayland.enable = true;
     settings = {

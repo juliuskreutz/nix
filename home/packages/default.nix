@@ -8,7 +8,7 @@
     nixfmt
 
     # Programs
-    jetbrains.idea
+    intellij-idea
     krita
     onlyoffice-desktopeditors
     pavucontrol
