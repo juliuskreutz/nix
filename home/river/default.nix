@@ -57,7 +57,7 @@
           "Super BTN_RIGHT" = "resize-view";
         };
       };
-      keyboard-layout = "de";
+      keyboard-layout = "-variant nodeadkeys de";
       set-repeat = "30 250";
       default-layout = "rivertile";
       focus-follows-cursor = "normal";
