@@ -71,6 +71,7 @@
           oxc.oxc-vscode
           james-yu.latex-workshop
           anthropic.claude-code
+          ltex-plus.vscode-ltex-plus
         ]
         ++ pkgs.vscode-utils.extensionsFromVscodeMarketplace [
           {
@@ -88,6 +89,7 @@
         "editor.mouseWheelZoom" = true;
         "editor.formatOnSave" = true;
         "terminal.integrated.stickyScroll.enabled" = false;
+        "ltex.ltex-ls.path" = "${pkgs.ltex-ls-plus}";
       };
     };
   };
